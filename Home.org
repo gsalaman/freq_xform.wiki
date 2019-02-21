@@ -4,5 +4,5 @@ Timing table for UNO:
 |FHT | 0.4 ms | 1ms | 2.1 ms | 4.9 ms |
 |FHT+g_mag| 1.3 ms | 2.9 ms | 5.4 ms | 13 ms |
 
-
+Note the 256 FHT on UNO brings memory to the hairy edge....I see some glitches, likely due to stack overflow.
 
