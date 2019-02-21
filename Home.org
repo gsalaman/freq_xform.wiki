@@ -1,0 +1,17 @@
+Timing table for UNO:
+| version | xform 32 | xform 64 | xform 128 | xform 256 |
+| FFT | ? | 30 ms | 66 ms | doesn't fit |
+|FHT+g_mag| 1.3 ms | 2.9 ms | 
+
+Using the FFT library, that transorm takes 30 ms...yikes!!!!
+
+
+Going to a 128 point transform, the numbers are:
+
+FHT with glenn mag:
+FFT:  66 ms.
+
+
+256 doesn't fit on UNO with FFT.
+FHT with glenn mag:
+
